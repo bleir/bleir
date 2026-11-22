@@ -8,6 +8,7 @@ and e-commerce. Specialized in React, Angular, TypeScript and Micro Frontend arc
 performance, shared component libraries and developer tooling. Takes end-to-end ownership of frontend
 applications, from technical design and delivery to code quality and CI/CD. Experienced in mentoring and leading
 code reviews.
+
 Actively uses AI-assisted development tools in daily work to speed up implementation, testing and refactoring,
 while keeping code quality and security under strict review. Currently expanding into full-stack development with
 Node.js and NestJS.
