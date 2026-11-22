@@ -3,7 +3,14 @@
 **Senior Frontend Engineer** · React, TypeScript, Next.js  
 Poland · Remote · [Portfolio](https://adamsalej.com) · [LinkedIn](https://www.linkedin.com/in/adam-s-8887226/) · [Email](mailto:contact@adamsalej.com)
 
-I build and maintain enterprise frontend platforms in regulated banking and fintech — microfrontends, monorepos, and design systems, with a focus on performance and long-term maintainability. Work includes retail banking products used in Poland and the Nordics (UniCredit, Fana Sparebank, Nordea).
+Senior Frontend Engineer with 12+ years of experience building enterprise web applications in banking, fintech
+and e-commerce. Specialized in React, Angular, TypeScript and Micro Frontend architecture, with a focus on
+performance, shared component libraries and developer tooling. Takes end-to-end ownership of frontend
+applications, from technical design and delivery to code quality and CI/CD. Experienced in mentoring and leading
+code reviews.
+Actively uses AI-assisted development tools in daily work to speed up implementation, testing and refactoring,
+while keeping code quality and security under strict review. Currently expanding into full-stack development with
+Node.js and NestJS.
 
 ### Stack
 **Core:** TypeScript, React, Next.js  
