@@ -16,5 +16,5 @@ Node.js and NestJS.
 ### Stack
 **Core:** TypeScript, React, Angular, Next.js  
 **Architecture:** Microfrontends, Nx / Turborepo, design systems  
-**State:** Redux Toolkit, TanStack Query, Zustand  
+**State:** Redux Toolkit, TanStack Query, Zustand, Angular Signals, RxJS  
 **Also:** Node / NestJS, PostgreSQL, Playwright, Azure DevOps
