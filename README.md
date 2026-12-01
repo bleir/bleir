@@ -1,6 +1,6 @@
 # Adam Salej
 
-**Senior Frontend Engineer** · React, TypeScript, Next.js  
+**Senior Frontend Engineer** · React, Angular, TypeScript, Next.js 
 Poland · Remote · [Portfolio](https://adamsalej.com) · [LinkedIn](https://www.linkedin.com/in/adam-s-8887226/) · [Email](mailto:contact@adamsalej.com)
 
 Senior Frontend Engineer with 12+ years of experience building enterprise web applications in banking, fintech
@@ -14,7 +14,7 @@ while keeping code quality and security under strict review. Currently expanding
 Node.js and NestJS.
 
 ### Stack
-**Core:** TypeScript, React, Next.js  
+**Core:** TypeScript, React, Angular, Next.js  
 **Architecture:** Microfrontends, Nx / Turborepo, design systems  
 **State:** Redux Toolkit, TanStack Query, Zustand  
 **Also:** Node / NestJS, PostgreSQL, Playwright, Azure DevOps
